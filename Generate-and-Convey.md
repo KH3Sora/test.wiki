@@ -26,7 +26,7 @@ Multiple generators can be connected together in order achieve a greater Capacit
 </div>
 
 <h2>Generators</h2>
-***
+
 <div id="Water-Wheel>
 <h3>Water Wheel</h3>
  <p>
