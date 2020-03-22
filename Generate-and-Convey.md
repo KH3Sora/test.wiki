@@ -6,7 +6,7 @@ Multiple generators can be connected together in order achieve a greater Capacit
 
 Generators
 
-* Water Wheel
+* [Water Wheel][Water Wheel]
 * Encased Fan
 * Furnace Engine
 
