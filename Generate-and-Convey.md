@@ -27,7 +27,7 @@ Multiple generators can be connected together in order achieve a greater Capacit
 
 <h2>Generators</h2>
 
-<div id="Water-Wheel>
+<div id="Water-Wheel">
 <h3>Water Wheel</h3>
  <p>
  One of the more basic generators is called the Water Wheel. This concept should sound familiar, especially to people that 
