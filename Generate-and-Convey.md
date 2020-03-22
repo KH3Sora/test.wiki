@@ -2,7 +2,7 @@ A lot of Create's machines need to be powered to operate. This power can be call
 
 Multiple generators can be connected together in order achieve a greater Capacity score for the attached kinetic network. When attaching new generators to running components, it is important that the added generator rotates in the same direction as the component it is attached to. When connecting two kinetic blocks with incompatible direction of rotation, you'll notice that the blocks just break. However, trouble-shooting this will be quite straight-forward - all you need to do is to include a means of reversing the rotation between the generator and the rest
 
-**Table of Contents**
+<h2>Table of Contents</h2>
 <div id="TOC">
  <ul>
 Generators
@@ -20,8 +20,10 @@ Conveyors
 * Gearbox
 * Gearshift
 * Clutch
+ </ul>
 
-**Generators**
+
+<h2>Generators</h2>
 ***
 
 **Water Wheel**
