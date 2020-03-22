@@ -1,38 +1,43 @@
-``A lot of Create's machines need to be powered to operate. This power can be called rotational force or just Rotation. There are a couple different components that can create this rotational force in one way or another, they are called Generators. Just generation alone won't get you very far though, it still has to be relayed to the desired machines. There is a variety of different blocks in Create that can achieve just that. Best is play around with each component to familiarize yourself with its abilities. It is important to know the options when having to deal with complex connection tasks in a potentially less forgiving environment. Below you will find a list of some generators as well as some means to get the rotational force to where its needed with some quick explanations.
+A lot of Create's machines need to be powered to operate. This power can be called rotational force or just Rotation. There are a couple different components that can create this rotational force in one way or another, they are called Generators. Just generation alone won't get you very far though, it still has to be relayed to the desired machines. There is a variety of different blocks in Create that can achieve just that. Best is play around with each component to familiarize yourself with its abilities. It is important to know the options when having to deal with complex connection tasks in a potentially less forgiving environment. Below you will find a list of some generators as well as some means to get the rotational force to where its needed with some quick explanations.
 
 Multiple generators can be connected together in order achieve a greater Capacity score for the attached kinetic network. When attaching new generators to running components, it is important that the added generator rotates in the same direction as the component it is attached to. When connecting two kinetic blocks with incompatible direction of rotation, you'll notice that the blocks just break. However, trouble-shooting this will be quite straight-forward - all you need to do is to include a means of reversing the rotation between the generator and the rest
 
 **Table of Contents**
 <div id="TOC">
  <ul>
-Generators
+  Generators
 
         <li>
             <a href="#Water-Wheel">Water Wheel</a>
         </li>
-* Encased Fan
-* Furnace Engine
+  * Encased Fan
+  * Furnace Engine
 
-Conveyors
+  Conveyors
 
-* Shaft
-* Cogwheels
-* Belts
-* Encased Belts
-* Gearbox
-* Gearshift
-* Clutch
+  * Shaft
+  * Cogwheels
+  * Belts
+  * Encased Belts
+  * Gearbox
+  * Gearshift
+  * Clutch
  </ul>
 </div>
 
 <h2>Generators</h2>
 ***
+<div id="Water-Wheel>
+<h3>Water Wheel</h3>
+ <p>
+ One of the more basic generators is called the Water Wheel. This concept should sound familiar, especially to people that 
+ have been playing modded minecraft for a bit. To get it spinning, all you have to do is get some water flowing around it. 
+ Pay attention the direction the water is flowing though, as it will spin at only half the rate when water flows in the 
+ wrong direction.
+ </p>
+</div>
+ ![](https://camo.githubusercontent.com/edbad1812834b886632a181d2ed3a2d3aa26f968/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3632323836373832303137303138323637362f3639303332313130353437303438383635362f657a6769662e636f6d2d63726f702e676966)
 
-**Water Wheel**
-
-One of the more basic generators is called the Water Wheel. This concept should sound familiar, especially to people that have been playing modded minecraft for a bit. To get it spinning, all you have to do is get some water flowing around it. Pay attention the direction the water is flowing though, as it will spin at only half the rate when water flows in the wrong direction.
-
-![](https://camo.githubusercontent.com/edbad1812834b886632a181d2ed3a2d3aa26f968/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3632323836373832303137303138323637362f3639303332313130353437303438383635362f657a6769662e636f6d2d63726f702e676966)
 
 [^]
 
@@ -118,4 +123,3 @@ Gallery
 
 ![](https://camo.githubusercontent.com/6b262a9093b23ed2e2343699ff2770f5aac9a6f5/68747470733a2f2f692e696d6775722e636f6d2f75774f747736462e6a7067)
 
-``
