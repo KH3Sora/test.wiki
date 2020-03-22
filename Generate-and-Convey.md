@@ -28,7 +28,7 @@ Multiple generators can be connected together in order achieve a greater Capacit
 <h2>Generators</h2>
 
 <div id="Water-Wheel">
-<h3>Water Wheel</h3>
+<h3><a href="#TOC">Water Wheel</a></h3>
  <p>
  One of the more basic generators is called the Water Wheel. This concept should sound familiar, especially to people that 
  have been playing modded minecraft for a bit. To get it spinning, all you have to do is get some water flowing around it. 
@@ -36,8 +36,8 @@ Multiple generators can be connected together in order achieve a greater Capacit
  wrong direction.
  </p>
 </div>
- ![](https://camo.githubusercontent.com/edbad1812834b886632a181d2ed3a2d3aa26f968/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3632323836373832303137303138323637362f3639303332313130353437303438383635362f657a6769662e636f6d2d63726f702e676966)
 
+![](https://camo.githubusercontent.com/edbad1812834b886632a181d2ed3a2d3aa26f968/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3632323836373832303137303138323637362f3639303332313130353437303438383635362f657a6769662e636f6d2d63726f702e676966)
 
 [^]
 
